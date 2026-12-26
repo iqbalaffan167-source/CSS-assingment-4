@@ -1,0 +1,84 @@
+.picture{
+     width: 80px;
+     height: 65px;
+     margin-left: 70px;
+     margin-right: 100px;
+}
+.parent{
+   display: flex;
+}
+.one{
+ text-decoration: none;
+ margin-right: 20px;   
+}
+.two{
+text-decoration: none;
+ margin-right: 20px; 
+}
+.three{
+text-decoration: none;
+ margin-right: 20px; 
+}
+.four{
+text-decoration: none;
+ margin-right: 20px; 
+}
+.five{
+text-decoration: none;
+ margin-right: 20px; 
+}
+.six{
+text-decoration: none;
+ margin-right: 20px; 
+}
+.to{
+    margin-top: 20px;
+    margin-left: 90px;
+    display: inline;
+    border: solid blue;
+    border-radius: 20px;
+    background-color: blue;
+    color: white;
+}
+.child3{
+    color: rgb(0, 0, 0);
+    margin-left: 470px;
+    margin-top: 100px;
+}
+.child4{
+    color: rgb(61, 25, 25);
+    margin-left: 520px;
+}
+.child5{
+    display: flex;
+    margin-left: 520px ;
+}
+.botton1 {
+  padding: 12px 28px;
+  font-size: 16px;
+  color: rgb(0, 0, 0);;                          /* text saaf nazar aaye */
+  background: rgba(255, 255, 255, 0.15); /* halka peechay ka rang/transparency */
+  backdrop-filter: blur(8px);            /* peechay ka hissa blur kare */
+  -webkit-backdrop-filter: blur(8px);    /* Safari support ke liye */
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  border-radius: 999px;                  /* gol/curve corners (pill shape) */
+  cursor: pointer;
+}
+.botton2 {
+  padding: 12px 28px;
+  font-size: 16px;
+  color: rgb(0, 0, 0);                          /* text saaf nazar aaye */
+  background: rgba(255, 255, 255, 0.15); /* halka peechay ka rang/transparency */
+  backdrop-filter: blur(8px);            /* peechay ka hissa blur kare */
+  -webkit-backdrop-filter: blur(8px);    /* Safari support ke liye */
+  border: 1px solid rgba(0, 0, 0, 0.35);
+  border-radius: 999px;                  /* gol/curve corners (pill shape) */
+  cursor: pointer;
+}
+.child6{
+    margin-top: 85px;
+    text-align: center;
+}
+.child7{
+    text-align: center;
+}
